@@ -10,6 +10,8 @@ My personal study notes for **SANS SEC450: Blue Team Fundamentals — Security O
 
 > **Status:** in progress. Sections 450.1–450.3 are complete; 450.4 and 450.5 are being written.
 
+> **Before this course:** [Cybersecurity Essentials](https://github.com/ammaryasser28/Cyber-Security-Essentials). This is the last course in the learning path.
+
 ## What's Covered
 
 - SOC structure, the alert-to-incident lifecycle, SIEM, automation, and incident management systems
@@ -56,7 +58,7 @@ My personal study notes for **SANS SEC450: Blue Team Fundamentals — Security O
 
 ---
 
-**Author:** Bn Yasser — SOC Analyst  
-[LinkedIn](https://www.linkedin.com/in/bn-yasser-424bb4215/) · [GitHub](https://github.com/ammaryasser28)
+**Author:** Bn Yasser — Cybersecurity Instructor  
+[LinkedIn](https://www.linkedin.com/in/bn-yasser/) · [GitHub](https://github.com/ammaryasser28)
 
 ⭐ If these notes help you, consider giving the repo a star.
